@@ -1,12 +1,12 @@
 const { createClient } = require('redis');
 
 
-const redisclient =createClient({
+const redisclient = createClient({
     username: 'default',
-    password: 'DSZxGPNCByhMzByYsOpo0qsV78EPFZyH',
+    password: '*******',
     socket: {
-        host: 'redis-11077.crce214.us-east-1-3.ec2.cloud.redislabs.com',
-        port: 11077
+        host: 'redis-13838.c241.us-east-1-4.ec2.cloud.redislabs.com',
+        port: 13838
     }
 });
 
